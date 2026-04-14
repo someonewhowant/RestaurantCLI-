@@ -1,8 +1,8 @@
-package com.restaurant.models;
+package com.restaurant.entity;
 
 import java.time.LocalDateTime;
 
-public class InventoryItem {
+public class InventoryItemEntity {
     private String id;
     private String name;
     private String unit;
@@ -10,7 +10,7 @@ public class InventoryItem {
     private LocalDateTime createdAt;
     private LocalDateTime updatedAt;
 
-    public InventoryItem(String id, String name, String unit, double quantity) {
+    public InventoryItemEntity(String id, String name, String unit, double quantity) {
         this.id = id;
         this.name = name;
         this.unit = unit;

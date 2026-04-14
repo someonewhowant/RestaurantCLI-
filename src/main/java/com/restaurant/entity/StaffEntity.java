@@ -1,19 +1,19 @@
-package com.restaurant.models;
+package com.restaurant.entity;
 
 import java.time.LocalDateTime;
 
-public class Staff {
+public class StaffEntity {
     private String id;
     private String name;
     private String role;
     private String status;
     private String createdAt;
 
-    public Staff(String id, String name, String role) {
+    public StaffEntity(String id, String name, String role) {
         this(id, name, role, "active");
     }
 
-    public Staff(String id, String name, String role, String status) {
+    public StaffEntity(String id, String name, String role, String status) {
         this.id = id;
         this.name = name;
         this.role = role;

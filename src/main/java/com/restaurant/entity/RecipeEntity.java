@@ -1,44 +1,22 @@
-package com.restaurant.models;
+package com.restaurant.entity;
 
+import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
-import java.time.LocalDateTime;
 
-public class Recipe {
+public class RecipeEntity {
     private String id;
     private String dishId;
     private String dishName;
-    private List<IngredientRequirement> ingredients;
+    private List<IngredientRequirementEntity> ingredients;
     private String createdAt;
     private String updatedAt;
 
-    public static class IngredientRequirement {
-        private String ingredientId;
-        private double quantity;
-
-        public IngredientRequirement(String ingredientId, double quantity) {
-            this.ingredientId = ingredientId;
-            this.quantity = quantity;
-        }
-
-        public String getIngredientId() {
-            return ingredientId;
-        }
-
-        public double getQuantity() {
-            return quantity;
-        }
-
-        public void setQuantity(double quantity) {
-            this.quantity = quantity;
-        }
-    }
-
-    public Recipe(String id, String dishId, String dishName) {
+    public RecipeEntity(String id, String dishId, String dishName) {
         this(id, dishId, dishName, new ArrayList<>());
     }
 
-    public Recipe(String id, String dishId, String dishName, List<IngredientRequirement> ingredients) {
+    public RecipeEntity(String id, String dishId, String dishName, List<IngredientRequirementEntity> ingredients) {
         this.id = id;
         this.dishId = dishId;
         this.dishName = dishName;
@@ -59,19 +37,19 @@ public class Recipe {
         return dishName;
     }
 
-    public List<IngredientRequirement> getIngredients() {
+    public List<IngredientRequirementEntity> getIngredients() {
         return ingredients;
     }
 
     public boolean addIngredient(String ingredientId, double quantity) {
-        for (IngredientRequirement req : ingredients) {
+        for (IngredientRequirementEntity req : ingredients) {
             if (req.getIngredientId().equals(ingredientId)) {
                 req.setQuantity(req.getQuantity() + quantity);
                 this.updatedAt = LocalDateTime.now().toString();
                 return true;
             }
         }
-        ingredients.add(new IngredientRequirement(ingredientId, quantity));
+        ingredients.add(new IngredientRequirementEntity(ingredientId, quantity));
         this.updatedAt = LocalDateTime.now().toString();
         return true;
     }
@@ -85,7 +63,7 @@ public class Recipe {
     }
 
     public boolean updateIngredientQuantity(String ingredientId, double quantity) {
-        for (IngredientRequirement req : ingredients) {
+        for (IngredientRequirementEntity req : ingredients) {
             if (req.getIngredientId().equals(ingredientId)) {
                 req.setQuantity(quantity);
                 this.updatedAt = LocalDateTime.now().toString();
@@ -109,5 +87,27 @@ public class Recipe {
 
     public void setUpdatedAt(String updatedAt) {
         this.updatedAt = updatedAt;
+    }
+
+    public static class IngredientRequirementEntity {
+        private String ingredientId;
+        private double quantity;
+
+        public IngredientRequirementEntity(String ingredientId, double quantity) {
+            this.ingredientId = ingredientId;
+            this.quantity = quantity;
+        }
+
+        public String getIngredientId() {
+            return ingredientId;
+        }
+
+        public double getQuantity() {
+            return quantity;
+        }
+
+        public void setQuantity(double quantity) {
+            this.quantity = quantity;
+        }
     }
 }
