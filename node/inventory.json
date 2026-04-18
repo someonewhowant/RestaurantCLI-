@@ -1,0 +1,42 @@
+[
+  {
+    "id": "beef",
+    "name": "Говядина",
+    "unit": "кг",
+    "quantity": 6,
+    "createdAt": "2026-04-18T08:04:49.293Z",
+    "updatedAt": "2026-04-18T08:04:49.293Z"
+  },
+  {
+    "id": "potato",
+    "name": "Картофель",
+    "unit": "кг",
+    "quantity": 32.8,
+    "createdAt": "2026-04-18T08:04:49.293Z",
+    "updatedAt": "2026-04-18T08:04:49.293Z"
+  },
+  {
+    "id": "beet",
+    "name": "Свёкла",
+    "unit": "кг",
+    "quantity": 6.6,
+    "createdAt": "2026-04-18T08:04:49.293Z",
+    "updatedAt": "2026-04-18T08:04:49.293Z"
+  },
+  {
+    "id": "cabbage",
+    "name": "Капуста",
+    "unit": "кг",
+    "quantity": 8.4,
+    "createdAt": "2026-04-18T08:04:49.293Z",
+    "updatedAt": "2026-04-18T08:04:49.293Z"
+  },
+  {
+    "id": "flour",
+    "name": "Мука",
+    "unit": "кг",
+    "quantity": 8.2,
+    "createdAt": "2026-04-18T08:04:49.293Z",
+    "updatedAt": "2026-04-18T08:04:49.293Z"
+  }
+]

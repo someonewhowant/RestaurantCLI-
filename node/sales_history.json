@@ -1,0 +1,414 @@
+[
+  {
+    "id": "order-1770131933744",
+    "tableId": "t1",
+    "waiterId": "staff-1770114518524",
+    "items": [],
+    "status": "закрыт",
+    "createdAt": "2026-02-03T15:18:53.744Z",
+    "closedAt": "2026-02-03T15:18:58.530Z",
+    "finalTotal": 0
+  },
+  {
+    "id": "order-1770131988688",
+    "tableId": "t2",
+    "waiterId": "staff-1770118500143",
+    "items": [
+      {
+        "menuItemId": "1",
+        "name": "Борщ",
+        "price": 120,
+        "quantity": 4
+      },
+      {
+        "menuItemId": "2",
+        "name": "Котлета по-киевски",
+        "price": 250,
+        "quantity": 4
+      },
+      {
+        "menuItemId": "5",
+        "name": "Паста карбонара",
+        "price": 220,
+        "quantity": 1
+      },
+      {
+        "menuItemId": "3",
+        "name": "Компот",
+        "price": 50,
+        "quantity": 2
+      }
+    ],
+    "status": "закрыт",
+    "createdAt": "2026-02-03T15:19:48.688Z",
+    "closedAt": "2026-02-03T15:20:10.699Z",
+    "finalTotal": 1800
+  },
+  {
+    "id": "order-1770133001910",
+    "tableId": "t1",
+    "waiterId": "staff-1770132322493",
+    "items": [
+      {
+        "menuItemId": "1",
+        "name": "Борщ",
+        "price": 120,
+        "quantity": 2
+      },
+      {
+        "menuItemId": "2",
+        "name": "Котлета по-киевски",
+        "price": 250,
+        "quantity": 4
+      },
+      {
+        "menuItemId": "3",
+        "name": "Компот",
+        "price": 50,
+        "quantity": 5
+      },
+      {
+        "menuItemId": "5",
+        "name": "Паста карбонара",
+        "price": 220,
+        "quantity": 2
+      },
+      {
+        "menuItemId": "4",
+        "name": "Цезарь",
+        "price": 180,
+        "quantity": 1
+      }
+    ],
+    "status": "закрыт",
+    "createdAt": "2026-02-03T15:36:41.911Z",
+    "closedAt": "2026-02-03T15:37:04.300Z",
+    "finalTotal": 2110
+  },
+  {
+    "id": "order-1770133047221",
+    "tableId": "t2",
+    "waiterId": "staff-1770132782251",
+    "items": [],
+    "status": "закрыт",
+    "createdAt": "2026-02-03T15:37:27.221Z",
+    "closedAt": "2026-02-03T15:37:29.898Z",
+    "finalTotal": 0
+  },
+  {
+    "id": "order-1770133080102",
+    "tableId": "t1",
+    "waiterId": "staff-1770132782251",
+    "items": [
+      {
+        "menuItemId": "3",
+        "name": "Компот",
+        "price": 50,
+        "quantity": 1
+      },
+      {
+        "menuItemId": "2",
+        "name": "Котлета по-киевски",
+        "price": 250,
+        "quantity": 4
+      },
+      {
+        "menuItemId": "1",
+        "name": "Борщ",
+        "price": 120,
+        "quantity": 4
+      }
+    ],
+    "status": "закрыт",
+    "createdAt": "2026-02-03T15:38:00.102Z",
+    "closedAt": "2026-02-03T15:38:10.986Z",
+    "finalTotal": 1530
+  },
+  {
+    "id": "order-1770189082863",
+    "tableId": "t2",
+    "waiterId": "staff-1770132322493",
+    "items": [
+      {
+        "menuItemId": "2",
+        "name": "Котлета по-киевски",
+        "price": 250,
+        "quantity": 7
+      },
+      {
+        "menuItemId": "1",
+        "name": "Борщ",
+        "price": 120,
+        "quantity": 2
+      },
+      {
+        "menuItemId": "5",
+        "name": "Паста карбонара",
+        "price": 220,
+        "quantity": 2
+      }
+    ],
+    "status": "закрыт",
+    "createdAt": "2026-02-04T07:11:22.863Z",
+    "closedAt": "2026-02-04T07:11:34.183Z",
+    "finalTotal": 2430
+  },
+  {
+    "id": "order-1770189062482",
+    "tableId": "t1",
+    "waiterId": "staff-1770132782251",
+    "items": [
+      {
+        "menuItemId": "1",
+        "name": "Борщ",
+        "price": 120,
+        "quantity": 2
+      },
+      {
+        "menuItemId": "2",
+        "name": "Котлета по-киевски",
+        "price": 250,
+        "quantity": 4
+      },
+      {
+        "menuItemId": "3",
+        "name": "Компот",
+        "price": 50,
+        "quantity": 2
+      }
+    ],
+    "status": "закрыт",
+    "createdAt": "2026-02-04T07:11:02.483Z",
+    "closedAt": "2026-02-04T07:11:52.616Z",
+    "finalTotal": 1340
+  },
+  {
+    "id": "order-1770192257866",
+    "tableId": "t1",
+    "waiterId": "staff-1770132322493",
+    "items": [
+      {
+        "menuItemId": "2",
+        "name": "Котлета по-киевски",
+        "price": 250,
+        "quantity": 4
+      },
+      {
+        "menuItemId": "1",
+        "name": "Борщ",
+        "price": 120,
+        "quantity": 2
+      }
+    ],
+    "status": "закрыт",
+    "createdAt": "2026-02-04T08:04:17.866Z",
+    "closedAt": "2026-02-04T09:36:56.929Z",
+    "finalTotal": 1240
+  },
+  {
+    "id": "order-1770198320209",
+    "tableId": "t1",
+    "waiterId": "staff-1770132322493",
+    "items": [
+      {
+        "menuItemId": "2",
+        "name": "Котлета по-киевски",
+        "price": 250,
+        "quantity": 1
+      },
+      {
+        "menuItemId": "1",
+        "name": "Борщ",
+        "price": 120,
+        "quantity": 2
+      }
+    ],
+    "status": "закрыт",
+    "createdAt": "2026-02-04T09:45:20.209Z",
+    "closedAt": "2026-02-04T09:46:52.039Z",
+    "finalTotal": 490
+  },
+  {
+    "id": "order-1770198456739",
+    "tableId": "t2",
+    "waiterId": "staff-1770132782251",
+    "items": [
+      {
+        "menuItemId": "2",
+        "name": "Котлета по-киевски",
+        "price": 250,
+        "quantity": 10
+      }
+    ],
+    "status": "закрыт",
+    "createdAt": "2026-02-04T09:47:36.739Z",
+    "closedAt": "2026-02-04T09:48:14.832Z",
+    "finalTotal": 2500
+  },
+  {
+    "id": "order-1770200373658",
+    "tableId": "t3",
+    "waiterId": "staff-1770200360963",
+    "items": [
+      {
+        "menuItemId": "2",
+        "name": "Котлета по-киевски",
+        "price": 250,
+        "quantity": 1
+      },
+      {
+        "menuItemId": "1",
+        "name": "Борщ",
+        "price": 120,
+        "quantity": 2
+      }
+    ],
+    "status": "закрыт",
+    "createdAt": "2026-02-04T10:19:33.658Z",
+    "closedAt": "2026-02-04T10:20:00.610Z",
+    "finalTotal": 490
+  },
+  {
+    "id": "order-1770200312178",
+    "tableId": "t1",
+    "waiterId": "staff-1770132322493",
+    "items": [
+      {
+        "menuItemId": "2",
+        "name": "Котлета по-киевски",
+        "price": 250,
+        "quantity": 4
+      },
+      {
+        "menuItemId": "1",
+        "name": "Борщ",
+        "price": 120,
+        "quantity": 5
+      },
+      {
+        "menuItemId": "3",
+        "name": "Компот",
+        "price": 50,
+        "quantity": 3
+      }
+    ],
+    "status": "закрыт",
+    "createdAt": "2026-02-04T10:18:32.178Z",
+    "closedAt": "2026-02-04T10:20:09.267Z",
+    "finalTotal": 1750
+  },
+  {
+    "id": "order-1770200328482",
+    "tableId": "t2",
+    "waiterId": "staff-1770132782251",
+    "items": [
+      {
+        "menuItemId": "2",
+        "name": "Котлета по-киевски",
+        "price": 250,
+        "quantity": 4
+      },
+      {
+        "menuItemId": "1",
+        "name": "Борщ",
+        "price": 120,
+        "quantity": 2
+      },
+      {
+        "menuItemId": "4",
+        "name": "Цезарь",
+        "price": 180,
+        "quantity": 1
+      },
+      {
+        "menuItemId": "3",
+        "name": "Компот",
+        "price": 50,
+        "quantity": 2
+      }
+    ],
+    "status": "закрыт",
+    "createdAt": "2026-02-04T10:18:48.482Z",
+    "closedAt": "2026-02-04T10:20:19.540Z",
+    "finalTotal": 1520
+  },
+  {
+    "id": "order-1774252708408",
+    "tableId": "t1",
+    "waiterId": "staff-1770132322493",
+    "items": [
+      {
+        "menuItemId": "1",
+        "name": "Борщ",
+        "price": 120,
+        "quantity": 2
+      },
+      {
+        "menuItemId": "2",
+        "name": "Котлета по-киевски",
+        "price": 250,
+        "quantity": 4
+      }
+    ],
+    "status": "закрыт",
+    "createdAt": "2026-03-23T07:58:28.409Z",
+    "closedAt": "2026-03-23T07:58:36.936Z",
+    "finalTotal": 1240
+  },
+  {
+    "id": "order-1774269830108",
+    "tableId": "t1",
+    "waiterId": "staff-1770132322493",
+    "items": [
+      {
+        "menuItemId": "1",
+        "name": "Борщ",
+        "price": 120,
+        "quantity": 2
+      },
+      {
+        "menuItemId": "2",
+        "name": "Котлета по-киевски",
+        "price": 250,
+        "quantity": 23
+      }
+    ],
+    "status": "закрыт",
+    "createdAt": "2026-03-23T12:43:50.108Z",
+    "closedAt": "2026-03-23T12:43:58.628Z",
+    "finalTotal": 5990
+  },
+  {
+    "id": "order-1774433081787",
+    "tableId": "t1",
+    "waiterId": "staff-1770132322493",
+    "items": [],
+    "status": "закрыт",
+    "createdAt": "2026-03-25T10:04:41.787Z",
+    "closedAt": "2026-03-25T10:05:04.882Z",
+    "finalTotal": 0
+  },
+  {
+    "id": "order-1776499707314",
+    "tableId": "t2",
+    "waiterId": "staff-1770132782251",
+    "items": [
+      {
+        "menuItemId": "1",
+        "name": "Борщ",
+        "price": 120,
+        "quantity": 1
+      },
+      {
+        "menuItemId": "2",
+        "name": "Котлета по-киевски",
+        "price": 250,
+        "quantity": 1
+      }
+    ],
+    "status": "закрыт",
+    "createdAt": "2026-04-18T08:08:27.314Z",
+    "closedAt": "2026-04-18T08:08:32.674Z",
+    "finalTotal": 370
+  }
+]

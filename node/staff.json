@@ -1,0 +1,30 @@
+[
+  {
+    "id": "staff-1770132322493",
+    "name": "Boris Britva",
+    "role": "официант",
+    "status": "active",
+    "createdAt": "2026-02-03T15:25:22.493Z"
+  },
+  {
+    "id": "staff-1770132396578",
+    "name": "Tony Pulya v zubax",
+    "role": "менеджер",
+    "status": "active",
+    "createdAt": "2026-02-03T15:26:36.578Z"
+  },
+  {
+    "id": "staff-1770132782251",
+    "name": "Valera",
+    "role": "официант",
+    "status": "active",
+    "createdAt": "2026-02-03T15:33:02.251Z"
+  },
+  {
+    "id": "staff-1770200360963",
+    "name": "Antoha",
+    "role": "официант",
+    "status": "active",
+    "createdAt": "2026-02-04T10:19:20.963Z"
+  }
+]

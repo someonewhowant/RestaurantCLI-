@@ -1,0 +1,44 @@
+[
+  {
+    "id": "recipe-1774434326670",
+    "dishId": "1",
+    "dishName": "Борщ",
+    "ingredients": [
+      {
+        "ingredientId": "beet",
+        "quantity": 0.3
+      },
+      {
+        "ingredientId": "potato",
+        "quantity": 0.4
+      },
+      {
+        "ingredientId": "cabbage",
+        "quantity": 0.2
+      }
+    ],
+    "createdAt": "2026-03-25T10:25:26.670Z",
+    "updatedAt": "2026-03-25T10:25:26.685Z"
+  },
+  {
+    "id": "recipe-1774434326685",
+    "dishId": "3",
+    "dishName": "Компот",
+    "ingredients": [
+      {
+        "ingredientId": "beet",
+        "quantity": 0.3
+      },
+      {
+        "ingredientId": "potato",
+        "quantity": 0.4
+      },
+      {
+        "ingredientId": "cabbage",
+        "quantity": 0.2
+      }
+    ],
+    "createdAt": "2026-03-25T10:25:26.685Z",
+    "updatedAt": "2026-03-25T10:25:26.685Z"
+  }
+]

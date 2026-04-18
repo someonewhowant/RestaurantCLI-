@@ -1,0 +1,21 @@
+{
+  "name": "vanilla-restaurant",
+  "version": "1.0.0",
+  "description": "A command-line restaurant management system",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "restaurant",
+    "management",
+    "cli",
+    "command-line"
+  ],
+  "author": "Vanilla Restaurant Team",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2"
+  }
+}
